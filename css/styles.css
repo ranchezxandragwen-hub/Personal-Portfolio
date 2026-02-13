@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Press Start 2P', cursive;
+}
+
+body {
+    background-color: #020617;
+    color: #00fff7;
+    text-align: center;
+}
+
+.home {
+    min-height: 100vh;
+    padding-top: 150px;
+}
+
+.insert-coin {
+    color: #facc15;
+    margin-bottom: 40px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0.3; }
+}
+
+.home h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    font-size: 12px;
+    margin-bottom: 50px;
+}
+
+.start-btn {
+    padding: 18px 35px;
+    border: 2px solid #00fff7;
+    text-decoration: none;
+    color: #00fff7;
+}
+
+.start-btn:hover {
+    background: #00fff7;
+    color: #020617;
+}
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    padding: 120px 40px;
+    position: relative;
+}
+
+.screen:target {
+    display: block;
+}
+
+.menu h2 {
+    margin-bottom: 60px;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    margin: 30px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #00fff7;
+}
+
+.menu a:hover {
+    color: #ff00ff;
+}
+
+.back-btn {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    text-decoration: none;
+    color: #00fff7;
+    font-size: 12px;
+}
+
+.back-btn:hover {
+    color: #ff00ff;
+}
+
+.avatar-img {
+    width: 220px;
+    margin: 40px 0;
+    border: 3px solid #00fff7;
+}
+
+.profile-info p {
+    margin: 20px 0;
+}
+
+.level-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 70px;
+    flex-wrap: wrap;
+}
+
+.level {
+    border: 2px solid #00fff7;
+    padding: 25px;
+    width: 250px;
+    transition: 0.3s ease;
+}
+
+.level h3 {
+    margin-bottom: 20px;
+}
+
+.level img {
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.level img:hover {
+    transform: scale(1.3);
+    z-index: 10;
+}
+
+.level:hover {
+    box-shadow: 0 0 15px #00fff7;
+}
+
+.boss {
+    border-color: red;
+    opacity: 0.6;
+}
+
+.skill {
+    margin: 40px auto;
+    width: 60%;
+    text-align: left;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.bar {
+    width: 100%;
+    height: 22px;
+    border: 2px solid #00fff7;
+    background: #111;
+}
+
+.fill {
+    height: 100%;
+    background: #00fff7;
+    box-shadow: 0 0 10px #00fff7;
+}
+
+.uiux { width: 77%; }
+.html { width: 89%; }
+.css  { width: 83%; }
+
+#contact p {
+    margin: 25px 0;
+}
+
+#contact a {
+    color: #00fff7;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #ff00ff;
+}
+
+.img-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.img-gallery img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border: 2px solid #00fff7;
+    transition: transform 0.3s ease;
+}
+
+.img-gallery img:hover {
+    transform: scale(1.15);
+    z-index: 10;
+}
+
+.level {
+    text-decoration: none;
+    color: #00fff7;
+    border: 2px solid #00fff7;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.level:hover {
+    box-shadow: 0 0 20px #00fff7;
+    transform: scale(1.05);
+}
+
+.preview {
+    text-align: center;
+    padding-bottom: 120px;
+}
+
+.preview-img {
+    width: 60%;
+    margin: 50px;
+    border: 3px solid #00fff7;
+}
+
+.level-boss{
+    text-decoration: none;
+    text-align: middle;
+    border: 3px solid red;
+    padding: 25px;
+    color: red;
+}
